@@ -1,10 +1,9 @@
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   animate,
   useInView,
   useReducedMotion,
 } from "framer-motion";
-import { useEffect, useState } from "react";
 
 interface AnimatedCounterProps {
   value: number;

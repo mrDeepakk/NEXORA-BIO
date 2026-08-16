@@ -1,5 +1,6 @@
-import { motion, type Variants } from "framer-motion";
+import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import { softReveal } from "../../lib/motion";
 import { cn } from "../../lib/utils";
 
 interface RevealProps {
@@ -20,22 +21,14 @@ export function Reveal({
   as = "div",
 }: RevealProps) {
   const Tag = motion[as as keyof typeof motion] as typeof motion.div;
-  const variants: Variants = {
-    hidden: { opacity: 0, y: 28, filter: "blur(6px)" },
-    visible: {
-      opacity: 1,
-      y: 0,
-      filter: "blur(0px)",
-      transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1], delay },
-    },
-  };
 
   return (
     <Tag
       initial="hidden"
       whileInView="visible"
       viewport={{ once, amount }}
-      variants={variants}
+      variants={softReveal}
+      custom={delay}
       className={cn(className)}
     >
       {children}

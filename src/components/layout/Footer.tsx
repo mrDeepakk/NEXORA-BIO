@@ -52,7 +52,7 @@ export function Footer() {
             <p className="font-sans text-[10px] font-medium uppercase tracking-[0.28em] text-fog">
               Connect
             </p>
-            <ul className="mt-5 flex items-center gap-3">
+            <ul className="mt-5 flex flex-wrap items-center gap-3">
               {SOCIAL_LINKS.map((social) => (
                 <li key={social.label}>
                   <a

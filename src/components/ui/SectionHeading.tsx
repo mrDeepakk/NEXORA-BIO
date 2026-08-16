@@ -59,8 +59,8 @@ export function SectionHeading({
 
       <h2
         className={cn(
-          "font-display font-medium tracking-[-0.03em] text-mist",
-          size === "xl" ? "text-[clamp(2.1rem,4.6vw,4rem)] leading-[1.03]" : "text-[clamp(1.8rem,3.6vw,3rem)] leading-[1.05]",
+          "text-mist",
+          size === "xl" ? "display-lg" : "display-md",
         )}
       >
         {title.map((line, i) => (

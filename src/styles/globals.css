@@ -18,28 +18,9 @@
   --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-swift: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --animate-scan: scan 9s linear infinite;
-  --animate-drift: drift 14s ease-in-out infinite;
   --animate-pulse-dot: pulse-dot 2.4s ease-in-out infinite;
   --animate-spin-slow: spin 24s linear infinite;
 
-  @keyframes scan {
-    0% {
-      transform: translateY(-100%);
-    }
-    100% {
-      transform: translateY(100%);
-    }
-  }
-  @keyframes drift {
-    0%,
-    100% {
-      transform: translate3d(0, 0, 0);
-    }
-    50% {
-      transform: translate3d(8px, -14px, 0);
-    }
-  }
   @keyframes pulse-dot {
     0%,
     100% {
@@ -113,14 +94,6 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-}
-
-@utility text-balance {
-  text-wrap: balance;
-}
-
-@utility text-pretty {
-  text-wrap: pretty;
 }
 
 /* Subtle film grain — gives the dark surface photographic depth */

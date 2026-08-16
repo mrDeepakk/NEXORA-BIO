@@ -17,12 +17,10 @@ export function Technology() {
           title={["Technology that", "understands biology."]}
           className="max-w-2xl"
         />
-        <Reveal delay={0.2} className="max-w-sm">
-          <p className="text-[15px] leading-relaxed text-steel">
-            Four disciplines, one operating system. Each area works at the boundary
-            where computation meets living systems.
-          </p>
-        </Reveal>
+        <p className="max-w-sm text-[15px] leading-relaxed text-steel">
+          Four disciplines, one operating system. Each area works at the boundary
+          where computation meets living systems.
+        </p>
       </div>
 
       <div className="grid gap-px overflow-hidden border border-white/[0.08] bg-white/[0.06] md:grid-cols-2">

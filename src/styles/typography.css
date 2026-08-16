@@ -13,6 +13,22 @@
   font-size: clamp(2.6rem, 7.2vw, 6.5rem);
 }
 
+.display-hero {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  font-size: clamp(2.6rem, 7vw, 6rem);
+}
+
+.display-cta {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  font-size: clamp(2.3rem, 6vw, 5.2rem);
+}
+
 .display-lg {
   font-family: var(--font-display);
   font-weight: 500;

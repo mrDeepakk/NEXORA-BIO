@@ -33,7 +33,7 @@ function CursorGlow() {
 /** Fixed atmospheric background layer shared across all sections. */
 function PageBackground() {
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0">
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
       <div className="absolute inset-0 bg-ink" />
       <div className="absolute inset-0 tech-grid opacity-60" />
       <div className="absolute -top-40 left-1/2 h-[720px] w-[1100px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(94,230,208,0.05)_0%,transparent_60%)]" />

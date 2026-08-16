@@ -54,3 +54,13 @@ export const wordReveal: Variants = {
     transition: { duration: 0.7, ease: EASE, delay: custom },
   }),
 };
+
+/** Quiet, blur-free reveal for secondary blocks — stillness by design. */
+export const softReveal: Variants = {
+  hidden: { opacity: 0, y: 18 },
+  visible: (custom: number = 0) => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.7, ease: EASE, delay: custom },
+  }),
+};

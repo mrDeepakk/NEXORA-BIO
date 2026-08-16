@@ -22,7 +22,6 @@ export function SectionLabel({ children, className, lineColor = "lime" }: Sectio
     >
       <span className={cn("h-px w-8", lineColors[lineColor])} />
       <span>{children}</span>
-      <span className="h-px w-1.5 bg-white/15" />
     </div>
   );
 }

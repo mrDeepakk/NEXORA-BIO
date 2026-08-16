@@ -34,8 +34,7 @@ export function Hero() {
         className="pointer-events-none absolute inset-0"
         aria-hidden="true"
       >
-        <div className="absolute -top-32 left-1/4 h-[480px] w-[680px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(94,230,208,0.07)_0%,transparent_65%)]" />
-        <div className="absolute bottom-0 right-1/5 h-[380px] w-[540px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(201,242,77,0.05)_0%,transparent_65%)]" />
+        <div className="absolute -top-40 right-0 h-[720px] w-[640px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(94,230,208,0.05)_0%,transparent_60%)]" />
       </motion.div>
 
       <div

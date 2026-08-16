@@ -52,7 +52,7 @@ export function Innovation() {
       <div className="lg:col-span-7">
         <Reveal delay={0.1}>
           <div className="relative">
-            <div className="relative aspect-square w-full max-w-[560px] overflow-hidden border border-white/10 bg-ink-2/60 md:aspect-[4/4]">
+            <div className="relative aspect-square w-full max-w-[560px] overflow-hidden border border-white/10 bg-ink-2/60">
               <ScientificGrid className="absolute inset-0 opacity-70" label="MOLECULAR" />
               <MolecularNetwork
                 className="absolute inset-0 cursor-crosshair"

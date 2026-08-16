@@ -1,11 +1,5 @@
 /* Utility animation classes used across the site */
 
-@keyframes line-draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
 @keyframes pulse-ring {
   0% {
     transform: scale(0.6);
@@ -14,15 +8,6 @@
   100% {
     transform: scale(2.2);
     opacity: 0;
-  }
-}
-
-@keyframes shimmer-line {
-  0% {
-    transform: translateX(-100%);
-  }
-  100% {
-    transform: translateX(250%);
   }
 }
 
@@ -44,19 +29,8 @@
   .pulse-ring::after {
     animation: none;
   }
-  .animate-scan,
-  .animate-drift,
   .animate-pulse-dot,
   .animate-spin-slow {
     animation: none;
   }
-}
-
-.scanline {
-  position: absolute;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(201, 242, 77, 0.35), transparent);
-  animation: scan 7s linear infinite;
 }

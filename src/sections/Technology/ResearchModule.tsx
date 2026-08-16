@@ -72,17 +72,17 @@ export function ResearchModule({ area }: ResearchModuleProps) {
         borderClass,
       )}
     >
-      <div
-        className={cn(
-          "pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full opacity-0 blur-2xl transition-opacity duration-700",
-          area.accent === "lime" ? "bg-lime/10" : "bg-teal/10",
-          hovered && "opacity-100",
-        )}
+      <span
         aria-hidden="true"
+        className={cn(
+          "pointer-events-none absolute inset-x-0 top-0 h-px origin-left scale-x-0 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]",
+          area.accent === "lime" ? "bg-lime/80" : "bg-teal/80",
+          hovered && "scale-x-100",
+        )}
       />
 
       <div className="relative flex items-start justify-between">
-        <span className="mono font-sans text-xs tracking-[0.2em] text-fog transition-colors duration-500 group-hover:text-steel">
+        <span className="mono font-sans text-sm tracking-[0.2em] text-fog transition-colors duration-500 group-hover:text-mist">
           {area.index}
         </span>
         <span className={cn("mono font-sans text-[10px] uppercase tracking-[0.22em] opacity-60 transition-opacity duration-500", accentClass)}>

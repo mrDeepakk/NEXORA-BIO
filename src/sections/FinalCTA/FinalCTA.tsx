@@ -1,27 +1,8 @@
 import { motion, type Variants } from "framer-motion";
 import { MagneticButton } from "../../components/ui/MagneticButton";
 import { ConvergingNetwork } from "./ConvergingNetwork";
-import { lineReveal, stagger } from "../../lib/motion";
+import { fadeUp, lineReveal, stagger } from "../../lib/motion";
 import { SECTION_IDS } from "../../lib/constants";
-
-const fadeBlock: Variants = {
-  hidden: { opacity: 0, y: 16, filter: "blur(4px)" },
-  visible: {
-    opacity: 1,
-    y: 0,
-    filter: "blur(0px)",
-    transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
-  },
-};
-
-const rise: Variants = {
-  hidden: { opacity: 0, y: 16 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
-  },
-};
 
 const fade: Variants = {
   hidden: { opacity: 0 },
@@ -54,10 +35,10 @@ export function FinalCTA() {
           </div>
         </motion.div>
 
-        <h2 className="font-display font-medium tracking-[-0.03em] text-mist">
+        <h2 className="text-mist">
           <span className="block overflow-hidden pb-1">
             <motion.span
-              className="block text-[clamp(2.3rem,6vw,5.2rem)] leading-[1.02]"
+              className="block display-cta"
               variants={lineReveal}
             >
               The next breakthrough
@@ -65,7 +46,7 @@ export function FinalCTA() {
           </span>
           <span className="block overflow-hidden pb-2">
             <motion.span
-              className="block text-[clamp(2.3rem,6vw,5.2rem)] leading-[1.02]"
+              className="block display-cta"
               variants={lineReveal}
               custom={0.12}
             >
@@ -74,16 +55,16 @@ export function FinalCTA() {
           </span>
         </h2>
 
-        <motion.p variants={fadeBlock}
+        <motion.p variants={fadeUp}
           className="mx-auto mt-7 max-w-xl text-base leading-relaxed text-steel md:text-lg"
         >
           Explore what becomes possible when biology meets precision engineering.
         </motion.p>
 
-        <motion.div variants={rise}
+        <motion.div variants={fadeUp}
           className="mt-12 flex justify-center"
         >
-        <MagneticButton href="mailto:deepakk.lpu@gmail.com"    strength={0.25}>
+          <MagneticButton href="mailto:hello@nexora.bio" strength={0.25}>
             Start a Conversation
           </MagneticButton>
         </motion.div>
